@@ -455,3 +455,129 @@ blockquote {
         min-width: 120px;
     }
 }
+
+
+/* ============================================================
+   AI Against Human Stupidity — article and homepage feature
+   ============================================================ */
+.initiative-intro {
+    margin: 48px 0 42px;
+    padding: 24px 28px;
+    background: #121225;
+    border: 1px solid #292943;
+    border-left: 3px solid #e94560;
+    border-radius: 8px;
+}
+
+.initiative-intro h2 {
+    margin-top: 6px;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 12px;
+}
+
+.initiative-intro p:last-child {
+    margin-bottom: 0;
+}
+
+.initiative-eyebrow {
+    color: #00d9ff;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.article-container {
+    max-width: 860px;
+    padding-top: 44px;
+}
+
+.article {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.article-header {
+    margin-bottom: 42px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid #292943;
+}
+
+.article-header h1 {
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.article-subtitle {
+    color: #aaaac4;
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+}
+
+.article-byline {
+    color: #777795;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.article section {
+    margin: 0 0 34px;
+}
+
+.article section h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.article p {
+    line-height: 1.85;
+}
+
+.article .featured-quote {
+    margin: 24px 0;
+    padding: 18px 22px;
+    border-left: 3px solid #e94560;
+    background: #141427;
+    color: #f0f0fa;
+    font-size: 1.12rem;
+    font-style: italic;
+    line-height: 1.75;
+}
+
+.article .about-author {
+    margin-top: 48px;
+    padding-top: 8px;
+    border-top: 1px solid #292943;
+}
+
+.article-back-link {
+    margin-top: 42px;
+    padding-top: 20px;
+    border-top: 1px solid #292943;
+}
+
+@media (max-width: 768px) {
+    .initiative-intro {
+        padding: 20px;
+        margin: 36px 0;
+    }
+
+    .article-container {
+        padding-top: 30px;
+    }
+
+    .article-header {
+        margin-bottom: 32px;
+    }
+
+    .article-subtitle {
+        font-size: 1.02rem;
+    }
+
+    .article .featured-quote {
+        padding: 15px 17px;
+        font-size: 1.02rem;
+    }
+}
