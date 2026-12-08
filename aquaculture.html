@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,25 +14,43 @@
     <div class="container">
         <h1>Aquaculture &amp; Intelligent Systems</h1>
 
+        <p><strong>From Monitoring Living Systems to Protecting Them</strong></p>
+
         <h2>Background</h2>
-        <p>Through my work with BTA, I became involved in aquaculture-related research and engineering projects. BTA produced feed for aquaculture. One of its needs was to create a small pilot aquaculture environment where its products could be tested before being sold and to provide additional technological support to customers.</p>
+        <p>Through my work with BTA from 2023 to 2026, I became involved in aquaculture-related research and engineering projects. BTA produced feed for aquaculture. One of its needs was to create a small pilot aquaculture environment where its products could be tested before being sold and to provide additional technological support to customers.</p>
+
         <p>Working with an established industrial company with real products, industrial activities, and international customers allowed me to approach aquaculture not simply as an academic subject, but as a complex real-world system involving biological, physical, sensing, computational, and operational components.</p>
 
-        <h2>Smart Aquaculture Monitoring and Control</h2>
-        <p>I developed a monitoring and control system for shrimp ponds and rainbow-trout ponds. The system involved:</p>
+        <h2>Intelligent Aquaculture Monitoring and Control</h2>
+
+        <p>I designed a system-level architecture for intelligent monitoring and control of aquaculture environments, initially focusing on shrimp farming and subsequently on rainbow-trout production.</p>
+
+        <p>My research explored how autonomous systems, environmental sensing, intelligent monitoring, and automated intervention could work together to improve the efficiency and reliability of aquaculture operations.</p>
+
+        <p>The proposed architecture brought together several engineering and research domains:</p>
+
         <ul>
-            <li>Environmental monitoring</li>
-            <li>Environmental control</li>
-            <li>Sensing</li>
-            <li>Embedded/system engineering</li>
-            <li>Aquaculture</li>
-            <li>Practical industrial R&D</li>
+            <li>Environmental monitoring and control</li>
+            <li>Autonomous underwater systems</li>
+            <li>Intelligent sensing and spatial monitoring</li>
+            <li>Embedded and system-level engineering</li>
+            <li>Intelligent anomaly detection</li>
+            <li>Automated environmental intervention</li>
+            <li>Practical industrial R&amp;D</li>
         </ul>
-        <p>This project revealed a strong connection between my existing engineering background and technology-oriented aquaculture R&D.</p>
+
+        <p>An important direction of this work was the use of autonomous underwater systems for continuous spatial monitoring and early detection of biological and environmental abnormalities.</p>
+
+        <p>Rather than simply responding to problems after they occur, the objective is to identify emerging problems before they develop into large-scale failures or biological disasters.</p>
+
+        <p>This conceptual work represents an intersection of autonomous systems, embedded engineering, artificial intelligence, and biological environments. It also revealed a strong connection between my existing engineering background and technology-oriented aquaculture R&amp;D.</p>
 
         <h2>Rainbow-Trout Aquaculture Emulator</h2>
+
         <p>I independently developed a Python-based emulator for rainbow-trout fish ponds. This was not simply a small simulation script. I collected fish-growth equations, fish-digestion models, environmental models, and other relevant equations from reference books and other sources, then implemented them in an interactive simulation environment.</p>
-        <p>The pond was divided into <strong>10 × 10 × 10 cm³ cells</strong>. Each cell maintained environmental information, while individual fish maintained their own state. The simulation considered factors including:</p>
+
+        <p>The pond was divided into <strong>10 × 10 × 10 cm cells</strong>. Each cell maintained environmental information, while individual fish maintained their own state. The simulation considered factors including:</p>
+
         <ul>
             <li>Fish density</li>
             <li>Neighboring cells and their characteristics</li>
@@ -42,13 +61,47 @@
             <li>Fish growth and survival</li>
             <li>Environmental stress</li>
         </ul>
+
         <p>The system could simulate approximately <span class="key-number">180 days</span> at hourly resolution. I also incorporated real temperature fluctuations obtained from a weather station in the target city.</p>
+
         <p>The output included information such as surviving fish, individual fish characteristics, temperature, oxygen, water contamination, and environmental conditions within pond cells.</p>
-        <p>I considered the emulator conceptually similar to GEM5 in one respect: both represent a complex system through models of individual components/states and simulate their behavior over time.</p>
+
+        <p>I considered the emulator conceptually similar to gem5 in one respect: both represent a complex system through models of individual components and their states, and simulate their behavior over time.</p>
+
+        <p>The research initially focused on shrimp farming, for which I collected and investigated relevant biological and environmental models. When the industrial requirements changed, I extended my research to rainbow trout and implemented the corresponding simulation environment.</p>
+
+        <p>An important architectural opportunity is the separation of species-specific biological models from the underlying simulation infrastructure, potentially enabling the framework to support different aquaculture species.</p>
+
+        <p>Beyond predicting growth and production, such a simulation environment provides a foundation for investigating the interactions between biological systems, environmental conditions, autonomous devices, and intelligent control strategies.</p>
 
         <h2>Industrial Validation</h2>
-        <p>The emulator was tested using information from several BTA customer farms. This should not be described as conventional academic validation. It was an industrial R&D project, and the available validation came from real information associated with BTA customer farms.</p>
-        <p>This makes the project particularly relevant to organizations working on aquaculture, water systems, environmental modelling, sensing, simulation, decision-support systems, and industrial R&D.</p>
+
+        <p>The emulator was tested using information from several BTA customer farms. This should not be described as conventional academic validation. It was an industrial R&amp;D project, and the available validation came from real information associated with BTA customer farms.</p>
+
+        <p>This makes the project particularly relevant to organizations working on aquaculture, water systems, environmental modelling, sensing, simulation, decision-support systems, and industrial R&amp;D.</p>
+
+        <h2>Beyond Aquaculture: Autonomous Systems and Resilience</h2>
+
+        <p>One of the most interesting research opportunities arising from this work is the integration of autonomous systems with computational models of living environments.</p>
+
+        <p>Unlike many conventional engineering environments, biological systems are continuously evolving. Local disturbances, delayed interventions, equipment failures, and inaccurate measurements can have consequences that propagate throughout the entire ecosystem.</p>
+
+        <p>This creates several interesting research directions:</p>
+
+        <ul>
+            <li>Simulation-based design and evaluation of autonomous systems</li>
+            <li>Intelligent monitoring and early anomaly detection</li>
+            <li>Adaptive sensing and environmental control</li>
+            <li>Fault injection and resilience evaluation</li>
+            <li>Resource-aware autonomous operation</li>
+            <li>Investigation of the consequences of engineering decisions on biological systems</li>
+        </ul>
+
+        <p>Such a research environment could enable the evaluation of autonomous systems not only through conventional engineering metrics, such as energy consumption, reliability, and operational efficiency, but also through their impact on the health, growth, stress, and survival of living organisms.</p>
+
+        <p>My long-term research interest in this project is to explore how autonomous systems can maintain and protect complex living environments under uncertainty, operational constraints, and system failures.</p>
+
+        <p>Aquaculture provides a particularly interesting real-world environment in which to investigate these challenges.</p>
 
         <div class="footer-contact">
             <p>📧 <a href="mailto:mh.sargolzaie@gmail.com">mh.sargolzaie@gmail.com</a> &nbsp;|&nbsp;
